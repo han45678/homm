@@ -66,9 +66,11 @@
     left: 0;
     right: 0;
     z-index: 1;
+    filter:drop-shadow(0px 0px size-m(7) rgba(0,0,0,.55));
     @media screen and (min-width: 768px) {
       width: size(410);
       top: size(289);
+    filter:drop-shadow(0px 0px size(10) rgba(0,0,0,.55));
     }
   }
 
@@ -79,9 +81,11 @@
     left: 0;
     right: 0;
     z-index: 1;
+    filter:drop-shadow(0px 0px size-m(7) rgba(0,0,0,.65));
     @media screen and (min-width: 768px) {
       width: size(324);
       top: size(517);
+    filter:drop-shadow(0px 0px size(10) rgba(0,0,0,.65));
     }
   }
 }

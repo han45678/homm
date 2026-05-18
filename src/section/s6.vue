@@ -40,8 +40,11 @@
 
 .s6 {
   width: 100%;
-  height: 100dvh;
+  height: size-m(727);
   position: relative;
+    @media screen and (min-width: 768px) {
+  height: size(1204);
+    }
   .title {
     position: absolute;
     z-index: 1;
