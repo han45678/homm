@@ -22,14 +22,14 @@
         data-aos-delay="200"
       >
         <span>46-75坪</span>
-      </h3>
+      </h3><!--  
       <img
         data-aos="zoom-out"
         data-aos-delay="300"
         src="./s2/logo.png"
         alt="logo"
         class="logo"
-      />
+      /> -->
     </div>
 
     <p class="txt">3D外觀透視示意圖</p>

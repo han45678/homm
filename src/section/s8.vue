@@ -13,10 +13,10 @@
           />
         </b>
 
-        <span> 酒店<br />設施 </span>
+        <span> 居所<br />設施 </span>
       </h2>
 
-      <p>入主 HOMM Residences 鴻居苑，<br />可使用HOMM鴻居酒店飯店設施。</p>
+      <p>全齡養身居所多元公設，<br />滿足品味社交與休閒放鬆需求。</p>
     </div>
 
     <div class="main" data-aos="zoom-out"
@@ -35,6 +35,7 @@
         <h3>
           {{ item.text }}
         </h3>
+      <span class="caption">情境示意圖</span>
       </div>
     </div>
 
@@ -51,12 +52,11 @@
               <img :src="item.pic" :alt="item.text" />
             </div>
             <h3>{{ item.text }}</h3>
+      <span class="caption">情境示意圖</span>
           </div>
         </SwiperSlide>
       </Swiper>
     </div>
-
-    <p class="text">以上圖片皆為情境示意圖</p>
   </article>
 </template>
 
@@ -65,21 +65,26 @@
 
 .s8 {
   width: 100%;
-  background-image: url(./s1/bg.jpg);
-  background-size: cover;
-  background-position: center center;
+    background: #162783;
   position: relative;
   overflow: hidden;
+  padding: 0 0 size-m(80);
   &::before {
     content: '';
     position: absolute;
     inset: 0;
     margin: auto;
-    background: rgba(22, 39, 131, 0.9);
+  background-image: url(./s8/bg.jpg);
+  background-size: cover;
+  background-position: center center;
+    mix-blend-mode:soft-light;
+    opacity: 0.5;
+    
   }
   @media screen and (min-width: 768px) {
     height: size(1336);
-    background-image: url(./s1/bgm.jpg);
+  padding: 0;
+    // background-image: url(./s1/bgm.webp);
   }
 
   .title {
@@ -179,6 +184,7 @@
       max-width: size(1447);
         .item {
           flex: 1;
+          position: relative;
         }
 
       /* 滑鼠移至 main 區塊時，設定全部項目的縮小倍率 */
@@ -291,12 +297,28 @@
     text-align: center;
     padding: size-m(10) 0 size-m(80) 0;
     text-shadow: 0 0 .3em #000;
+    
     @media screen and (min-width: 768px) {
       position: absolute;
       font-size: size(16);
-      left: size(15);
-      bottom: size(15);
+      right:14em;
+      bottom:7em;
       padding:0;
+      br{
+        display:none;
+      }
+    }
+  }
+  .caption{
+    color: #fffC;
+    font-weight: 300;
+    font-size: size-m(9);
+      bottom: 4.8em;
+      right: .8em;  
+      position: absolute;
+    @media screen and (min-width: 768px) {
+      font-size: size(12);
+      bottom: 9.5em;
     }
   }
 }
@@ -313,19 +335,19 @@ import pic4 from './s8/pic4.webp';
 const info = [
   {
     pic: pic1,
-    text: '全日餐廳'
+    text: '酒窖品酒兼私廚區'
   },
   {
     pic: pic2,
-    text: '宴會廳'
+    text: '虛擬高爾夫'
   },
   {
     pic: pic3,
-    text: '健身房&泳池'
+    text: '戶外露臺'
   },
   {
     pic: pic4,
-    text: '兒童俱樂部'
+    text: '屋頂種植區'
   }
 ];
 </script>
