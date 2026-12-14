@@ -37,13 +37,15 @@ export default {
         title: "需求房型",
         hold: "請選擇房型",
         option: [ "一房","兩房", "三房"],
-        bypass:true,　
+        type: "select",
+        required: true,
       }, 
       budget: {
         title: "預算",
         hold: "請選擇區間",
         option: ["1000萬以下", "1000萬～1500萬", "1500萬～2000萬", "2000萬以上"],
-        bypass:true, //必填開啟使用1000萬-1500萬、1501萬-2000萬、2001萬以上
+        type: "select",
+        required: true, //必填開啟使用1000萬-1500萬、1501萬-2000萬、2001萬以上
       },
 
         /*
@@ -55,6 +57,25 @@ export default {
     */
 },
 
+    // 控制表單欄位（新系統格式）
+    //性別
+    formConfig: {
+        gender: {
+            enabled: false, // 原本沒有性別欄位
+            required: false
+        }
+    },
+    //縣市地區
+    locationConfig: {
+        city: {
+            enabled: true,
+            required: false
+        },
+        area: {
+            enabled: true,
+            required: false
+        }
+    },
     navList: [
         /*
         {
